@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Damodar Reddy's Blood Bank - Request Blood</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                Damodar Reddy's Blood Bank
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="request.html" class="active">Request Blood</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+                <li><a href="contact.html" class="secondary">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section style="text-align: center; margin-bottom: 3rem;">
+            <h2>Request Blood Components</h2>
+            <p style="max-width: 800px; margin: 0 auto;">
+                We supply whole blood, packed red cells, platelets, and plasma to registered hospitals and patients. Please fill out the requisition form for prompt dispatch.
+            </p>
+        </section>
+
+        <div class="img-container hero-img">
+            <img src="assets/images/request_transport.jpg" alt="Blood Thermal Transport Boxes">
+        </div>
+
+        <section class="grid" style="margin-bottom: 4rem;">
+            <div class="card">
+                <h3>Submit Requisition</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="hospital_name">Hospital/Clinic Name</label>
+                        <input type="text" id="hospital_name" name="hospital_name" placeholder="Enter hospital name">
+                    </div>
+                    <div class="form-group">
+                        <label for="patient_name">Patient Name</label>
+                        <input type="text" id="patient_name" name="patient_name" placeholder="Enter patient name">
+                    </div>
+                    <div class="form-group">
+                        <label for="blood_group">Blood Group Required</label>
+                        <select id="blood_group" name="blood_group">
+                            <option value="">Select Group</option>
+                            <option value="A+">A Positive (A+)</option>
+                            <option value="A-">A Negative (A-)</option>
+                            <option value="B+">B Positive (B+)</option>
+                            <option value="B-">B Negative (B-)</option>
+                            <option value="O+">O Positive (O+)</option>
+                            <option value="O-">O Negative (O-)</option>
+                            <option value="AB+">AB Positive (AB+)</option>
+                            <option value="AB-">AB Negative (AB-)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="units">Units Required</label>
+                        <input type="number" id="units" name="units" min="1" max="10" placeholder="1">
+                    </div>
+                    <button type="button" class="btn-secondary">Submit Request</button>
+                </form>
+            </div>
+            
+            <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                <div>
+                    <h3>Required Documentation</h3>
+                    <p>For all blood requests, we strictly require:</p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        <li>Original requisition form signed by the attending doctor.</li>
+                        <li>Patient's blood sample for cross-matching.</li>
+                        <li>Hospitals seal and registration details.</li>
+                    </ul>
+                </div>
+                <div class="img-container" style="margin-bottom: 0;">
+                    <img src="assets/images/request_forms.jpg" alt="Medical Requisition Forms">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="nav-container">
+            <p>&copy; 2026 Damodar Reddy's Blood Bank Center. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Damodar Reddy's Blood Bank - Inventory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                Damodar Reddy's Blood Bank
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="request.html">Request Blood</a></li>
+                <li><a href="inventory.html" class="active">Inventory</a></li>
+                <li><a href="contact.html" class="secondary">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section style="text-align: center; margin-bottom: 3rem;">
+            <h2>Live Blood Inventory Dashboard</h2>
+            <p style="max-width: 800px; margin: 0 auto;">
+                Check the real-time availability of different blood groups at our center. We regularly update our stock using advanced component separation equipment.
+            </p>
+        </section>
+
+        <div class="img-container hero-img">
+            <img src="assets/images/inventory_board.jpg" alt="Digital Blood Availability Board">
+        </div>
+
+        <section class="card" style="margin-bottom: 4rem;">
+            <h3>Current Availability (Units)</h3>
+            <div style="overflow-x: auto; margin-top: 1.5rem;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Blood Group</th>
+                            <th>Whole Blood</th>
+                            <th>Packed RBC</th>
+                            <th>Platelets</th>
+                            <th>Plasma</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="highlight-critical">A+</td>
+                            <td>24</td>
+                            <td>12</td>
+                            <td>5</td>
+                            <td>8</td>
+                            <td><span class="badge-success">Sufficient</span></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-critical">A-</td>
+                            <td>2</td>
+                            <td>1</td>
+                            <td>0</td>
+                            <td>2</td>
+                            <td><span class="badge-urgent">Urgent Need</span></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-critical">B+</td>
+                            <td>45</td>
+                            <td>20</td>
+                            <td>10</td>
+                            <td>15</td>
+                            <td><span class="badge-success">Sufficient</span></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-critical">B-</td>
+                            <td>3</td>
+                            <td>2</td>
+                            <td>1</td>
+                            <td>1</td>
+                            <td><span class="badge-urgent">Urgent Need</span></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-critical">O+</td>
+                            <td>50</td>
+                            <td>30</td>
+                            <td>12</td>
+                            <td>20</td>
+                            <td><span class="badge-success">Sufficient</span></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-critical">O-</td>
+                            <td>4</td>
+                            <td>1</td>
+                            <td>1</td>
+                            <td>3</td>
+                            <td><span class="badge-urgent">Urgent Need</span></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-critical">AB+</td>
+                            <td>18</td>
+                            <td>8</td>
+                            <td>4</td>
+                            <td>6</td>
+                            <td><span class="badge-success">Sufficient</span></td>
+                        </tr>
+                        <tr>
+                            <td class="highlight-critical">AB-</td>
+                            <td>1</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>1</td>
+                            <td><span class="badge-urgent">Critical Shortage</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="img-container">
+            <img src="assets/images/inventory_centrifuge.jpg" alt="Blood Centrifuge Machine">
+        </div>
+    </main>
+
+    <footer>
+        <div class="nav-container">
+            <p>&copy; 2026 Damodar Reddy's Blood Bank Center. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
